@@ -1,0 +1,8 @@
+.venv/
+out/
+.git/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.hypothesis/
+*.egg-info/

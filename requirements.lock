@@ -1,0 +1,12 @@
+# Fully pinned, transitively resolved dependency lock (generated with `pip freeze` on Python 3.12).
+# Runtime
+numpy==2.1.3
+# Test / verification
+attrs==26.1.0
+hypothesis==6.122.3
+iniconfig==2.3.1
+mpmath==1.3.0
+packaging==26.4
+pluggy==1.7.0
+pytest==8.3.4
+sortedcontainers==2.4.0
