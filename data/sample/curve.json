@@ -1,0 +1,12 @@
+{
+  "name": "INR-GSEC-ZERO (illustrative)",
+  "currency": "INR",
+  "reference_date": "2026-12-04",
+  "interpolation": "LOG_LINEAR_DF",
+  "nodes": [
+    {"tenor": 0.25, "rate": 0.0545}, {"tenor": 0.5, "rate": 0.0552}, {"tenor": 1, "rate": 0.0561},
+    {"tenor": 2, "rate": 0.0585}, {"tenor": 3, "rate": 0.0603}, {"tenor": 5, "rate": 0.0628},
+    {"tenor": 7, "rate": 0.0645}, {"tenor": 10, "rate": 0.0661}, {"tenor": 15, "rate": 0.0679},
+    {"tenor": 30, "rate": 0.0702}
+  ]
+}
