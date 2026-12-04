@@ -1,6 +1,6 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Machum Roy Choudhury
-**Institution & Roll Identifier:** VIT | [Roll Number]
+**Institution & Roll Identifier:** Vellore Institute of Technology (VIT), Vellore | 23BCE0287
 **GitHub Repository Link:** https://github.com/MRC005/YUBI
 **Target Commit Hash:** [SHA]
 
