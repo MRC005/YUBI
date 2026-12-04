@@ -2,7 +2,7 @@
 **Candidate Name:** Machum Roy Choudhury
 **Institution & Roll Identifier:** Vellore Institute of Technology (VIT), Vellore | 23BCE0287
 **GitHub Repository Link:** https://github.com/MRC005/YUBI
-**Target Commit Hash:** [SHA]
+**Target Commit Hash:** eef744c79c2e742e656561a8e792cf8938bb2ce6
 
 ## 1. Problem Definition
 Turn term sheets and noisy quotes into exact, reproducible prices, yields and risk across all market conventions (day counts, stubs, holidays, ex-coupon, amortisation), keep bad ticks off the marks, and revalue whole books fast. "Price elasticity of demand" means two sensitivities: of price to yield (duration), and of investor demand to the quoted price (for distributing inventory).
